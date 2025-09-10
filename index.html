@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZASLO — Tu estilo, tu voz, tu camisa</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #1a1a1a;
+      color: #eee;
+    }
+    header {
+      background-color: #4b0082;
+      padding: 30px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      letter-spacing: 2px;
+    }
+    header p {
+      font-style: italic;
+      margin-top: 10px;
+      font-size: 1.2em;
+    }
+    .catalogo {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+    .producto {
+      background-color: #2e2e2e;
+      margin: 15px;
+      padding: 15px;
+      border-radius: 10px;
+      width: 250px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.1);
+    }
+    .producto img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    .producto h3 {
+      margin: 10px 0 5px;
+      font-size: 1.2em;
+    }
+    .producto p {
+      margin: 5px 0;
+    }
+    .boton-comprar {
+      background-color: #4b0082;
+      color: white;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .formulario {
+      background-color: #2e2e2e;
+      margin: 30px auto;
+      padding: 20px;
+      width: 90%;
+      max-width: 500px;
+      border-radius: 10px;
+    }
+    .formulario h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 5px;
+      background-color: #444;
+      color: white;
+    }
+    button {
+      background-color: #4b0082;
+      color: white;
+      padding: 10px;
+      border: none;
+      width: 100%;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .contacto {
+      text-align: center;
+      margin: 40px 0;
+    }
+    .contacto a {
+      color: #4b0082;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ZASLO</h1>
+    <p>Tu estilo, tu voz, tu camisa</p>
+  </header>
+
+  <section class="catalogo">
+    <div class="producto">
+      <img src="https://via.placeholder.com/250x300?text=Camisa+Clásica" alt="Camisa Clásica">
+      <h3>Camisa Clásica</h3>
+      <p>Desde $45.000 COP</p>
+      <button class="boton-comprar">Agregar al carrito</button>
+    </div>
+    <div class="producto">
+      <img src="https://via.placeholder.com/250x300?text=Camisa+Oversize" alt="Camisa Oversize">
+      <h3>Camisa Oversize</h3>
+      <p>Desde $50.000 COP</p>
+      <button class="boton-comprar">Agregar al carrito</button>
+    </div>
+    <div class="producto">
+      <img src="https://via.placeholder.com/250x300?text=Estampado+Personalizado" alt="Estampado Personalizado">
+      <h3>Estampado Personalizado</h3>
+      <p>Precio según diseño</p>
+      <button class="boton-comprar">Agregar al carrito</button>
+    </div>
+  </section>
+
+  <section class="formulario">
+    <h2>Personaliza tu pedido</h2>
+    <input type="text" placeholder="Tu nombre completo" required>
+    <input type="tel" placeholder="Número de contacto" required>
+    <select required>
+      <option value="">Selecciona tipo de camisa</option>
+      <option value="clasica">Clásica</option>
+      <option value="oversize">Oversize</option>
+    </select>
+    <textarea placeholder="Describe tu estampado personalizado" rows="4" required></textarea>
+    <select required>
+      <option value="">Fecha estimada de recogida</option>
+      <option value="8">En 8 días</option>
+      <option value="10">En 10 días</option>
+      <option value="15">En 15 días</option>
+    </select>
+    <button>Enviar pedido</button>
+  </section>
+
+  <div class="contacto">
+    <p>¿Tienes dudas o quieres hablar directamente?</p>
+    <a href="https://wa.me/573132169404" target="_blank">Contáctanos por WhatsApp</a>
+    <p>Pagos por Nequi al número: <strong>3008933148</strong></p>
+  </div>
+
+  <footer>
+    &copy; 2025 ZASLO. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
